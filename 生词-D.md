@@ -1,4 +1,4 @@
 # Delicious
 ```
-a: 美味的
+adj: 美味的
 ```
