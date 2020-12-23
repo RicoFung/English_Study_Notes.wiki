@@ -10,7 +10,11 @@ n: 娱乐
 ```
 n:  体验；经验
 ```
-# nvironmentally
+# Environmentally
 ```
 adj: 环保地
+```
+# Exclamation
+```
+n: 感叹
 ```
