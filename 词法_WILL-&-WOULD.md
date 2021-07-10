@@ -8,3 +8,5 @@
 |  | I ***would*** help you, if I were a rich man. | 
 | 将会（肯定） | 将会（有礼貌、委婉、柔软）|
 | ***Will*** you do me a favor? | ***Would*** you do me a favor? | 
+|  | 过去习惯 |
+|  | When I was little, I ***would*** sleep at 10 PM. | 
