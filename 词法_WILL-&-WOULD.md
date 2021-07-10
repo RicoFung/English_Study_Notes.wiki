@@ -4,4 +4,4 @@
 | / | Last year, you said you ***would*** quit smoking! | 
 | / | You promised you ***would*** come! | 
 | 将会（肯定） | 将会（没那么武断/有所保留）|
-| I ***will*** help you. | I ***would*** help you. | 
+| I ***will*** help you. | I ***would*** help you, but I know you dont's want my help. | 
