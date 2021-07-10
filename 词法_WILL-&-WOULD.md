@@ -6,3 +6,5 @@
 | 将会（肯定） | 将会（没那么武断/有所保留）|
 | I ***will*** help you. | I ***would*** help you, but I know you don't want my help. | 
 |  | I ***would*** help you, if I were a rich man. | 
+| 将会（肯定） | 将会（有礼貌、委婉、柔软）|
+| ***Will*** you do me a favor? | ***Would*** you do me a favor? | 
